@@ -25,9 +25,11 @@ function Cover({ open, onOpen }) {
     <div className="panel left" /><div className="panel right" />
     <div className="front">
       <Mark />
-      <h1>Taranpreet <span>&amp;</span> Harjasjot</h1>
-      <p className="cover-date">24 January 2027 <span>·</span> Mohali</p>
-      <button onClick={onOpen}>Open invitation <span aria-hidden="true">→</span></button>
+    <p className="cover-family">TOGETHER WITH THEIR FAMILIES</p>
+    <h1 className="cover-names"><span>Taranpreet</span><span className="ampersand">&amp;</span><span>Harjasjot</span></h1>
+    <p className="cover-date">24 January 2027 <span aria-hidden="true">·</span> Mohali</p>
+    <p className="cover-celebration">A celebration of love</p>
+    <button type="button" onClick={onOpen}>OPEN INVITATION <span aria-hidden="true">→</span></button>
     </div>
   </div>
 }
